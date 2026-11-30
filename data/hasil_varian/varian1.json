@@ -1,0 +1,73 @@
+{
+  "varian": 1,
+  "nama": "Penentuan k (Metode Elbow)",
+  "yang_diubah": "Jumlah klaster ditentukan dari titik siku kurva inertia",
+  "fitur_dipakai": [
+    "Rating",
+    "Reviews",
+    "Installs"
+  ],
+  "k_terpilih": 4,
+  "metrik_utama": {
+    "silhouette": 0.4948
+  },
+  "metrik_pendukung": {
+    "inertia": 5320.9
+  },
+  "tabel_k": [
+    {
+      "k": 2,
+      "inertia": 12517.4475,
+      "silhouette": 0.5915,
+      "davies_bouldin": 0.6098
+    },
+    {
+      "k": 3,
+      "inertia": 6842.2682,
+      "silhouette": 0.5654,
+      "davies_bouldin": 0.6151
+    },
+    {
+      "k": 4,
+      "inertia": 5320.9015,
+      "silhouette": 0.4948,
+      "davies_bouldin": 0.7347
+    },
+    {
+      "k": 5,
+      "inertia": 4176.5973,
+      "silhouette": 0.5203,
+      "davies_bouldin": 0.761
+    },
+    {
+      "k": 6,
+      "inertia": 3534.8548,
+      "silhouette": 0.5251,
+      "davies_bouldin": 0.8139
+    },
+    {
+      "k": 7,
+      "inertia": 2963.991,
+      "silhouette": 0.5137,
+      "davies_bouldin": 0.8089
+    },
+    {
+      "k": 8,
+      "inertia": 2436.6809,
+      "silhouette": 0.5403,
+      "davies_bouldin": 0.7498
+    },
+    {
+      "k": 9,
+      "inertia": 2106.7766,
+      "silhouette": 0.5354,
+      "davies_bouldin": 0.7314
+    },
+    {
+      "k": 10,
+      "inertia": 1857.9615,
+      "silhouette": 0.5397,
+      "davies_bouldin": 0.7576
+    }
+  ]
+}
