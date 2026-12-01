@@ -1,0 +1,63 @@
+{
+  "k": 2,
+  "silhouette": 0.5915,
+  "davies_bouldin": 0.6099,
+  "ari_rata_rata": 1.0,
+  "jumlah_baris": 9659,
+  "jumlah_anggota": {
+    "0": 7328,
+    "1": 2331
+  },
+  "asal_keputusan": "Bagian 5 kelompok",
+  "himpunan_fitur": "A",
+  "versi_sklearn": "1.6.1",
+  "nama_segmen": {
+    "0": "Reviews rendah, Installs rendah",
+    "1": "Reviews tinggi, Installs tinggi"
+  },
+  "profil_relatif": {
+    "0": {
+      "Rating": -0.08,
+      "Reviews": -0.53,
+      "Installs": -0.51
+    },
+    "1": {
+      "Rating": 0.24,
+      "Reviews": 1.65,
+      "Installs": 1.6
+    }
+  },
+  "masukan": [
+    {
+      "kolom": "Rating",
+      "label": "Rating aplikasi",
+      "satuan": "skala 1-5",
+      "min": 3.25,
+      "maks": 5.0,
+      "awal": 4.3,
+      "rata": 4.221311729992753,
+      "sd": 0.4002420162939661
+    },
+    {
+      "kolom": "Reviews",
+      "label": "Jumlah ulasan",
+      "satuan": "ulasan",
+      "min": 0.0,
+      "maks": 73563.75,
+      "awal": 969.0,
+      "rata": 18661.888057769957,
+      "sd": 28359.657331784343
+    },
+    {
+      "kolom": "Installs",
+      "label": "Jumlah unduhan",
+      "satuan": "unduhan",
+      "min": 0.0,
+      "maks": 2498500.0,
+      "awal": 100000.0,
+      "rata": 700431.3517962522,
+      "sd": 974823.7882642199
+    }
+  ],
+  "keterbatasan": "Model ini dibuat untuk latihan metode klastering, bukan untuk keputusan nyata. Keluarannya adalah nomor segmen berdasarkan kemiripan pola, bukan prediksi, bukan skor, dan bukan penilaian kualitas aplikasi. Nilai masukan dibatasi pada rentang data bersih (pencilan sudah dibatasi), sehingga aplikasi dengan ulasan atau unduhan jauh di atas rentang itu tidak dapat diisikan apa adanya."
+}

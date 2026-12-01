@@ -1,0 +1,63 @@
+{
+  "k_terpilih": 2,
+  "asal_k": "2 dari 3 kriteria menunjuk k ini",
+  "himpunan_A": {
+    "fitur": [
+      "Rating",
+      "Reviews",
+      "Installs"
+    ],
+    "silhouette": 0.5915,
+    "davies_bouldin": 0.6099,
+    "inertia": 12519.67
+  },
+  "himpunan_B": {
+    "fitur": [
+      "Rating",
+      "Installs"
+    ],
+    "silhouette": 0.5374,
+    "davies_bouldin": 0.6268,
+    "inertia": 10768.23
+  },
+  "dibuang_kembar": [
+    "Reviews"
+  ],
+  "dibuang_datar": [
+    "Rating"
+  ],
+  "himpunan_terpilih": "A",
+  "fitur_terpilih": [
+    "Rating",
+    "Reviews",
+    "Installs"
+  ],
+  "metrik_utama": {
+    "silhouette": 0.5915
+  },
+  "metrik_pendukung": {
+    "inertia": 12519.67,
+    "davies_bouldin": 0.6099
+  },
+  "catatan": "Himpunan lengkap justru lebih baik. Fitur yang disaring ternyata masih menyumbang pembeda, sehingga penyaringan tidak diteruskan.",
+  "jumlah_anggota": {
+    "0": 7328,
+    "1": 2331
+  },
+  "profil_relatif": {
+    "0": {
+      "Rating": -0.08,
+      "Reviews": -0.53,
+      "Installs": -0.51
+    },
+    "1": {
+      "Rating": 0.24,
+      "Reviews": 1.65,
+      "Installs": 1.6
+    }
+  },
+  "nama_otomatis": {
+    "0": "Reviews rendah, Installs rendah",
+    "1": "Reviews tinggi, Installs tinggi"
+  }
+}

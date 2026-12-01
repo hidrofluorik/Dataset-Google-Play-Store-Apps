@@ -1,89 +1,75 @@
 {
   "varian": 3,
-  "nama": "Penentuan k dengan Davies-Bouldin Index",
-  "kriteria": "Davies-Bouldin Index terendah",
-  "pemeriksa_silang": "Calinski-Harabasz Index tertinggi",
-  "fitur_dipakai": [
+  "nama": "Pemilihan fitur dan profil klaster",
+  "yang_diubah": "Himpunan fitur: A 3 fitur dibandingkan B 2 fitur, pada k=2",
+  "k_dipakai": 2,
+  "asal_k": "mengikuti k_terpilih pada varian2.json",
+  "himpunan_A": {
+    "fitur": [
+      "Rating",
+      "Reviews",
+      "Installs"
+    ],
+    "silhouette": 0.591495,
+    "davies_bouldin": 0.609801,
+    "inertia": 12517.4475
+  },
+  "himpunan_B": {
+    "fitur": [
+      "Rating",
+      "Installs"
+    ],
+    "silhouette": 0.537416,
+    "davies_bouldin": 0.626836,
+    "inertia": 10767.0876
+  },
+  "dibuang_kembar": [
+    "Reviews"
+  ],
+  "dibuang_datar": [
+    "Rating"
+  ],
+  "fitur_B_awal": [
+    "Installs"
+  ],
+  "fallback_B": true,
+  "himpunan_terpilih": "A",
+  "fitur_terpilih": [
     "Rating",
     "Reviews",
     "Installs"
   ],
   "k_terpilih": 2,
-  "k_menurut_calinski_harabasz": 10,
-  "kedua_indeks_sepakat": false,
-  "tafsiran": "klaster rapat di dalam dan berjauhan antarklaster",
-  "catatan": "Kedua indeks berbeda: DBI menunjuk k=2, Calinski-Harabasz menunjuk k=10. Selisihnya perlu dijelaskan, bukan diabaikan. Pada k=10 nilai DBI adalah 0.7576, selisih +0.1478 dari nilai terendah. Calinski-Harabasz cenderung naik pada k kecil karena pembaginya ikut mengecil, sehingga pada data yang strukturnya lemah ia sering memuncak lebih awal daripada DBI.",
   "metrik_utama": {
-    "davies_bouldin": 0.6098
+    "silhouette": 0.591495
   },
   "metrik_pendukung": {
-    "calinski_harabasz": 15648.7,
-    "silhouette": 0.5915,
-    "inertia": 12517.45
+    "davies_bouldin": 0.609801,
+    "inertia": 12517.4475
   },
-  "tabel_k": [
-    {
-      "k": 2,
-      "inertia": 12517.4475,
-      "silhouette": 0.5915,
-      "davies_bouldin": 0.6098,
-      "calinski_harabasz": 12698.2676
+  "catatan": "Himpunan A menghasilkan Silhouette lebih tinggi daripada B.",
+  "jumlah_anggota": {
+    "0": 2332,
+    "1": 7327
+  },
+  "persen_anggota": {
+    "0": 24.14,
+    "1": 75.86
+  },
+  "profil_relatif": {
+    "0": {
+      "Rating": 0.24,
+      "Reviews": 1.65,
+      "Installs": 1.6
     },
-    {
-      "k": 3,
-      "inertia": 6842.2682,
-      "silhouette": 0.5654,
-      "davies_bouldin": 0.6151,
-      "calinski_harabasz": 15618.576
-    },
-    {
-      "k": 4,
-      "inertia": 5320.9015,
-      "silhouette": 0.4948,
-      "davies_bouldin": 0.7347,
-      "calinski_harabasz": 14308.3293
-    },
-    {
-      "k": 5,
-      "inertia": 4176.5973,
-      "silhouette": 0.5203,
-      "davies_bouldin": 0.761,
-      "calinski_harabasz": 14331.2349
-    },
-    {
-      "k": 6,
-      "inertia": 3534.8548,
-      "silhouette": 0.5251,
-      "davies_bouldin": 0.8139,
-      "calinski_harabasz": 13895.5284
-    },
-    {
-      "k": 7,
-      "inertia": 2963.991,
-      "silhouette": 0.5137,
-      "davies_bouldin": 0.8089,
-      "calinski_harabasz": 14118.281
-    },
-    {
-      "k": 8,
-      "inertia": 2436.6809,
-      "silhouette": 0.5403,
-      "davies_bouldin": 0.7498,
-      "calinski_harabasz": 15017.0834
-    },
-    {
-      "k": 9,
-      "inertia": 2106.7766,
-      "silhouette": 0.5354,
-      "davies_bouldin": 0.7314,
-      "calinski_harabasz": 15385.0799
-    },
-    {
-      "k": 10,
-      "inertia": 1857.9615,
-      "silhouette": 0.5397,
-      "davies_bouldin": 0.7576,
-      "calinski_harabasz": 15648.7373
+    "1": {
+      "Rating": -0.08,
+      "Reviews": -0.53,
+      "Installs": -0.51
     }
-  ]
+  },
+  "nama_otomatis": {
+    "0": "Reviews tinggi, Installs tinggi",
+    "1": "Reviews rendah, Installs rendah"
+  }
 }
