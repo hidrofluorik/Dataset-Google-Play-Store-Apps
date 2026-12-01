@@ -12,8 +12,8 @@
   "himpunan_fitur": "A",
   "versi_sklearn": "1.6.1",
   "nama_segmen": {
-    "0": "Reviews rendah, Installs rendah",
-    "1": "Reviews tinggi, Installs tinggi"
+    "0": "Aplikasi kurang populer (unduhan dan ulasan rendah)",
+    "1": "Aplikasi populer (unduhan dan ulasan tinggi)"
   },
   "profil_relatif": {
     "0": {
@@ -59,5 +59,10 @@
       "sd": 974823.7882642199
     }
   ],
-  "keterbatasan": "Model ini dibuat untuk latihan metode klastering, bukan untuk keputusan nyata. Keluarannya adalah nomor segmen berdasarkan kemiripan pola, bukan prediksi, bukan skor, dan bukan penilaian kualitas aplikasi. Nilai masukan dibatasi pada rentang data bersih (pencilan sudah dibatasi), sehingga aplikasi dengan ulasan atau unduhan jauh di atas rentang itu tidak dapat diisikan apa adanya."
+  "keterbatasan": "Model ini dibuat untuk latihan metode klastering, bukan untuk keputusan nyata. Keluarannya adalah nomor segmen berdasarkan kemiripan pola, bukan prediksi, bukan skor, dan bukan penilaian kualitas aplikasi. Nilai masukan dibatasi pada rentang data bersih (pencilan sudah dibatasi), sehingga aplikasi dengan ulasan atau unduhan jauh di atas rentang itu tidak dapat diisikan apa adanya.",
+  "tindakan_disarankan": {
+    "0": "Tingkatkan visibilitas: perbaiki deskripsi dan kata kunci di toko aplikasi, dorong pengguna memberi ulasan, dan pantau rating",
+    "1": "Pertahankan kualitas: rilis pembaruan rutin, jaga rating, dan tanggapi ulasan agar basis pengguna tetap bertahan"
+  },
+  "nama_diisi_manual": true
 }

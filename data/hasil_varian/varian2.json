@@ -1,0 +1,75 @@
+{
+  "varian": 2,
+  "nama_varian": "Silhouette Score",
+  "k": 2,
+  "k_terpilih": 2,
+  "metode_penentuan_k": "Silhouette Score tertinggi",
+  "jumlah_data": 9659,
+  "fitur": [
+    "Rating",
+    "Reviews",
+    "Installs"
+  ],
+  "standardisasi": "StandardScaler",
+  "seed": 42,
+  "silhouette_tertinggi": 0.5914795435546721,
+  "jumlah_silhouette_negatif": 17,
+  "persen_silhouette_negatif": 0.1760016564861787,
+  "tabel_per_k": [
+    {
+      "k": 2,
+      "inertia": 12519.672538544914,
+      "silhouette": 0.5914795435546721,
+      "davies_bouldin": 0.6098610984375933
+    },
+    {
+      "k": 3,
+      "inertia": 6844.46900721349,
+      "silhouette": 0.5653724965437974,
+      "davies_bouldin": 0.615549711522312
+    },
+    {
+      "k": 4,
+      "inertia": 5323.473358542137,
+      "silhouette": 0.4947201730286545,
+      "davies_bouldin": 0.7350900071435246
+    },
+    {
+      "k": 5,
+      "inertia": 4178.49066687468,
+      "silhouette": 0.5201923561754046,
+      "davies_bouldin": 0.7609611954485332
+    },
+    {
+      "k": 6,
+      "inertia": 3536.069453057557,
+      "silhouette": 0.5250908618754777,
+      "davies_bouldin": 0.8136553548302513
+    },
+    {
+      "k": 7,
+      "inertia": 2965.239639681832,
+      "silhouette": 0.535191237307819,
+      "davies_bouldin": 0.7776378723613483
+    },
+    {
+      "k": 8,
+      "inertia": 2436.6967055085443,
+      "silhouette": 0.5381024025875366,
+      "davies_bouldin": 0.7611024027915982
+    },
+    {
+      "k": 9,
+      "inertia": 2116.213698865672,
+      "silhouette": 0.5251768569779728,
+      "davies_bouldin": 0.728850634370615
+    },
+    {
+      "k": 10,
+      "inertia": 1860.2459400093517,
+      "silhouette": 0.5371936732068487,
+      "davies_bouldin": 0.7546682514664538
+    }
+  ],
+  "catatan": "Diagram silhouette dibuat pada K terpilih; nilai negatif ditafsirkan sebagai aplikasi yang lebih dekat ke cluster tetangga."
+}
